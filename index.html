@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="视觉设计作品集在线浏览" />
+    <title>视觉设计作品集</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main>
+      <header class="site-header">
+        <a class="brand" href="#viewer" aria-label="返回作品集顶部">
+          <span class="brand-mark" aria-hidden="true">V</span>
+          <span>作品集</span>
+        </a>
+        <nav aria-label="作品集操作">
+          <a class="button button-quiet" href="portfolio.pdf" target="_blank" rel="noopener">全屏浏览</a>
+          <a class="button" href="portfolio.pdf" download>下载 PDF</a>
+        </nav>
+      </header>
+
+      <section class="intro" aria-labelledby="page-title">
+        <p class="eyebrow">VISUAL DESIGN PORTFOLIO</p>
+        <h1 id="page-title">视觉设计作品集</h1>
+        <p>在线浏览完整作品，也可全屏打开或下载 PDF。</p>
+      </section>
+
+      <section id="viewer" class="viewer" aria-label="作品集 PDF 浏览器">
+        <object data="portfolio.pdf#view=FitH" type="application/pdf" aria-label="视觉设计作品集 PDF">
+          <div class="pdf-fallback">
+            <p>你的浏览器暂不支持内嵌 PDF 浏览。</p>
+            <a class="button" href="portfolio.pdf" target="_blank" rel="noopener">打开作品集</a>
+          </div>
+        </object>
+      </section>
+    </main>
+    <footer>© <span id="year"></span> Visual Design Portfolio</footer>
+    <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+  </body>
+</html>
