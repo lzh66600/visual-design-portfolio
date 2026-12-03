@@ -1,41 +1,39 @@
 <!doctype html>
 <html lang="zh-CN">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="description" content="视觉设计作品集在线浏览" />
-    <title>视觉设计作品集</title>
-    <link rel="stylesheet" href="styles.css" />
-  </head>
-  <body>
-    <main>
-      <header class="site-header">
-        <a class="brand" href="#viewer" aria-label="返回作品集顶部">
-          <span class="brand-mark" aria-hidden="true">V</span>
-          <span>作品集</span>
-        </a>
-        <nav aria-label="作品集操作">
-          <a class="button button-quiet" href="portfolio.pdf" target="_blank" rel="noopener">全屏浏览</a>
-          <a class="button" href="portfolio.pdf" download>下载 PDF</a>
-        </nav>
-      </header>
-
-      <section class="intro" aria-labelledby="page-title">
-        <p class="eyebrow">VISUAL DESIGN PORTFOLIO</p>
-        <h1 id="page-title">视觉设计作品集</h1>
-        <p>在线浏览完整作品，也可全屏打开或下载 PDF。</p>
-      </section>
-
-      <section id="viewer" class="viewer" aria-label="作品集 PDF 浏览器">
-        <object data="portfolio.pdf#view=FitH" type="application/pdf" aria-label="视觉设计作品集 PDF">
-          <div class="pdf-fallback">
-            <p>你的浏览器暂不支持内嵌 PDF 浏览。</p>
-            <a class="button" href="portfolio.pdf" target="_blank" rel="noopener">打开作品集</a>
-          </div>
-        </object>
-      </section>
-    </main>
-    <footer>© <span id="year"></span> Visual Design Portfolio</footer>
-    <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
-  </body>
-</html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="视觉设计作品集在线浏览">
+  <title>视觉设计作品集</title>
+  <link rel="stylesheet" href="styles.css">
+  <style>.viewer { line-height: 0; } .viewer img { display: block; width: 100%; height: auto; } .viewer img:not(:last-child) { aspect-ratio: 2 / 5; } </style>
+</head>
+<body>
+<main>
+  <header class="site-header">
+    <a class="brand" href="#viewer"><span class="brand-mark" aria-hidden="true">V</span><span>作品集</span></a>
+    <nav><a class="button" href="portfolio.pdf" download>下载 PDF</a></nav>
+  </header>
+  <section class="intro"><p class="eyebrow">VISUAL DESIGN PORTFOLIO</p><h1>视觉设计作品集</h1><p>向下滑动，浏览完整作品。</p></section>
+  <section id="viewer" class="viewer" aria-label="视觉设计作品集">
+    <img src="part-01.jpg" width="1200" height="3000" alt="作品集，第 1 部分">
+    <img src="part-02.jpg" width="1200" height="3000" loading="lazy" alt="作品集，第 2 部分">
+    <img src="part-03.jpg" width="1200" height="3000" loading="lazy" alt="作品集，第 3 部分">
+    <img src="part-04.jpg" width="1200" height="3000" loading="lazy" alt="作品集，第 4 部分">
+    <img src="part-05.jpg" width="1200" height="3000" loading="lazy" alt="作品集，第 5 部分">
+    <img src="part-06.jpg" width="1200" height="3000" loading="lazy" alt="作品集，第 6 部分">
+    <img src="part-07.jpg" width="1200" height="3000" loading="lazy" alt="作品集，第 7 部分">
+    <img src="part-08.jpg" width="1200" height="3000" loading="lazy" alt="作品集，第 8 部分">
+    <img src="part-09.jpg" width="1200" height="3000" loading="lazy" alt="作品集，第 9 部分">
+    <img src="part-10.jpg" width="1200" height="3000" loading="lazy" alt="作品集，第 10 部分">
+    <img src="part-11.jpg" width="1200" height="3000" loading="lazy" alt="作品集，第 11 部分">
+    <img src="part-12.jpg" width="1200" height="3000" loading="lazy" alt="作品集，第 12 部分">
+    <img src="part-13.jpg" width="1200" height="3000" loading="lazy" alt="作品集，第 13 部分">
+    <img src="part-14.jpg" width="1200" height="3000" loading="lazy" alt="作品集，第 14 部分">
+    <img src="part-15.jpg" width="1200" height="3000" loading="lazy" alt="作品集，第 15 部分">
+    <img src="part-16.jpg" width="1200" height="3000" loading="lazy" alt="作品集，第 16 部分">
+    <img src="part-17.jpg" width="1200" height="3000" loading="lazy" alt="作品集，第 17 部分">
+    <img src="part-18.jpg" width="1200" height="1078" loading="lazy" alt="作品集，第 18 部分">
+  </section>
+</main><footer>Visual Design Portfolio</footer>
+</body></html>
